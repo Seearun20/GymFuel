@@ -1,0 +1,12 @@
+{
+  "chicken_wings": 0,
+  "cup_cakes": 1,
+  "deviled_eggs": 2,
+  "donuts": 3,
+  "french_fries": 4,
+  "fried_rice": 5,
+  "hamburger": 6,
+  "ice_cream": 7,
+  "pizza": 8,
+  "samosa": 9
+}
